@@ -1,5 +1,9 @@
 teste
 
+<<<<<<< HEAD
 ALOUu
 
 outra linha
+=======
+ALOUuu
+>>>>>>> 7b6aa5eb7fa02a133a8a3be916671209a9506ede
